@@ -1,5 +1,4 @@
 command=/usr/local/bin/tmux-startup
-theme = "tokyonight_moon"
 window-decoration = false
 mouse-hide-while-typing = true
 bold-is-bright = true
@@ -13,3 +12,11 @@ keybind = global:ctrl+backquote=toggle_quick_terminal
 
 # Slowdown mouse scrolling
 mouse-scroll-multiplier = 0.95
+
+theme = blade-runner
+custom-shader = shaders/blade-runner-bloom-h.glsl
+custom-shader = shaders/blade-runner-bloom-v.glsl
+custom-shader-animation = false
+# macOS only (window-colorspace = display-p3 is required for bloom activation):
+font-thicken = true
+window-colorspace = display-p3
