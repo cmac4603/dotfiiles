@@ -14,7 +14,7 @@ return {
     -- rust
     -- With lazy.nvim
     {
-        "alexpasmantier/krust.nvim",
+        "alexpasmantier/krust.nvim", -- nicer rust diagnostics
         ft = "rust",
         opts = {
             keymap = "<leader>k",
