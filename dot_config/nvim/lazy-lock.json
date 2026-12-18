@@ -1,7 +1,7 @@
 {
   "Comment.nvim": { "branch": "master", "commit": "e30b7f2008e52442154b66f7c519bfd2f1e32acb" },
   "advanced-git-search.nvim": { "branch": "main", "commit": "cead1214709226bdef89093f0c58964fb65c81e8" },
-  "atlas.nvim": { "branch": "main", "commit": "112cf84cd693585c6f02b7d578b63a28f7aee5ee" },
+  "atlas.nvim": { "branch": "main", "commit": "4678b0223e187a6eb125a53b75db61ca41e0e83f" },
   "auto-hlsearch.nvim": { "branch": "main", "commit": "77502069b22e48ab7736fe9cf53e1fdac1923bca" },
   "barbecue.nvim": { "branch": "main", "commit": "3e31404f0b93a2c30d151abf0648650ac811c664" },
   "beside.nvim": { "branch": "main", "commit": "5686b86da2bd0c2ec85946aa9ace7e692d172d7d" },
