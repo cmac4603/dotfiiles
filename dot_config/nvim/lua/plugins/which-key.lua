@@ -284,7 +284,7 @@ return {
             {
                 "<leader>gdc",
                 "<CMD>DiffviewClose<CR>",
-                desc = "Toggle the Git commit panel",
+                desc = "Close DiffView",
             },
             {
                 "<leader>gdf",
