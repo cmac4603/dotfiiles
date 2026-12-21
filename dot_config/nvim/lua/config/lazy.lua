@@ -71,7 +71,7 @@ vim.api.nvim_create_autocmd({ "CmdWinEnter" }, {
 
 vim.api.nvim_create_autocmd({ "TextYankPost" }, {
     callback = function()
-        vim.highlight.on_yank({ higroup = "Visual", timeout = 200 })
+        vim.hl.hl_op({ higroup = "Visual", timeout = 200 })
     end,
 })
 
@@ -89,13 +89,6 @@ augroup remember_folds
   autocmd BufWinEnter *.* silent! loadview
 augroup END
 ]])
-
-vim.api.nvim_create_autocmd({ "BufWritePost" }, {
-    pattern = { "*.java" },
-    callback = function()
-        vim.lsp.codelens.refresh()
-    end,
-})
 
 vim.api.nvim_create_autocmd({ "BufWritePre" }, {
     callback = function()
