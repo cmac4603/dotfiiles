@@ -49,8 +49,7 @@
       "command": [
         "/home/cmac4603/.atuin/bin/atuin",
         "mcp"
-      ],
-      "enabled": true
+      ]
     },
       "linear": {
         "type": "local",
@@ -98,21 +97,19 @@
         "command": [
           "/Users/cmacrae/.atuin/bin/atuin",
           "mcp"
-        ],
-        "enabled": true
+        ]
       },
      "crane": {
         "type": "local",
         "command": [
           "/Users/cmacrae/.local/bin/crane",
           "--mcp"
-        ],
-        "enabled": true
+        ]
       },
       "fastly": {
         "type": "local",
         "command": ["bunx", "-p", "@fastly/mcp", "fastly-mcp"],
-        "env": {
+        "environment": {
           "FASTLY_API_TOKEN": "{env:FASTLY_API_TOKEN}"
         }
       },
@@ -149,6 +146,15 @@
           "mcp-remote@latest",
           "https://mcp.sentry.dev/mcp"
         ]
+      },
+      "sumo-logic": {
+        "type": "remote",
+        "url": "https://mcp.us2.sumologic.com/mcp",
+        "oauth": {
+            "client_id": "{{ .sumo_mcp_client_id }}",
+            "client_secret": "{{ .sumo_mcp_client_secret }}",
+            "redirect_uri": "http://localhost:8888/callback"
+        }
       },
 {{- end }}
       "context7": {
