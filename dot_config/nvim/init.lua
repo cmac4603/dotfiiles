@@ -6,7 +6,7 @@ require("config.dap")
 
 vim.loader.enable()
 
-vim.cmd.colorscheme("blade-runner")
+vim.cmd.colorscheme("duskhaven")
 
 require("nvim-dap-projects").search_project_config()
 
